@@ -1,0 +1,16 @@
+{
+  "name": "scifinime-vaked-dev",
+  "compatibility_date": "2026-11-28",
+  "compatibility_flags": ["nodejs_compat"],
+  "pages_build_output_dir": "./dist",
+  "vars": {
+    "STUDIO_PUBLIC_BASE_URL": "https://scifinime.vaked.dev",
+    "STRIPE_PRICE_BASE": "price_1UgnveDKWikTuBCu7iQmDPZN",
+    "STRIPE_PRICE_SUPPORTER": "price_1UgnvmDKWikTuBCueqWv9pv2",
+    "STRIPE_PRICE_PATRON": "price_1UgnvtDKWikTuBCuw9q48LtG",
+    "STRIPE_PORTAL_CONFIGURATION": "bpc_1UgnvwDKWikTuBCuL5oaNLuX",
+    "STRIPE_AUTOMATIC_TAX": "true",
+    "GITHUB_RELEASES_URL": "https://github.com/8b-is/peter-blue-and-bella-releases/releases/tag/v0.3.0",
+    "GAME_VERSION": "0.3.0"
+  }
+}
