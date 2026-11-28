@@ -20,8 +20,8 @@ const MOCK_ENV: PagesEnv = {
   STRIPE_PORTAL_CONFIGURATION: "bpc_1UgnvwDKWikTuBCuL5oaNLuX",
   STRIPE_AUTOMATIC_TAX: "true",
   GITHUB_RELEASES_URL:
-    "https://github.com/8b-is/peter-blue-and-bella-releases/releases/tag/v0.3.0",
-  GAME_VERSION: "0.3.0",
+    "https://github.com/8b-is/peter-blue-and-bella-releases/releases/tag/v0.4.0",
+  GAME_VERSION: "0.4.0",
 };
 
 async function signStripePayload(secret: string, ts: number, payload: string): Promise<string> {

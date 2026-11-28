@@ -42,43 +42,40 @@ export const RELEASE_BUNDLES: readonly ReleaseBundle[] = [
     slug: "macos",
     title: "macOS Universal Standalone (.zip)",
     filename: "PeterBlueBella-macOS.zip",
-    sha256: "ff500e9c6193cf2c33c06882995572865b69722e43098dfbadb13ca8f09acc48",
-    sizeBytes: 41_066_293,
+    sha256: "35cdf5aa3d32d0e48435ae52e2697cc9b6f6fb4bad39323bc08f1e829f479450",
+    sizeBytes: 41_829_370,
     downloadUrl:
-      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.3.0/PeterBlueBella-macOS.zip",
+      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.4.0/PeterBlueBella-macOS.zip",
     tierNote: "Chapter 1 Standalone · DRM-Free",
   },
   {
     slug: "windows",
     title: "Windows 64-bit Standalone (.zip)",
     filename: "PeterBlueBella-Windows.zip",
-    sha256: "e2e8bc46d356e858e0a911f6a7b23a44f5d1d3d0f5ae8f24d374c0fafe9b4efa",
-    sizeBytes: 46_484_501,
+    sha256: "297f13a68b3090e926e1b5eda3997b9b8991a7394c6a1fe0e786a846758649e2",
+    sizeBytes: 47_275_157,
     downloadUrl:
-      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.3.0/PeterBlueBella-Windows.zip",
+      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.4.0/PeterBlueBella-Windows.zip",
     tierNote: "Chapter 1 Standalone · DRM-Free",
   },
   {
     slug: "linux",
     title: "Linux x86_64 Vulkan Standalone (.tar.gz)",
     filename: "PeterBlueBella-Linux.tar.gz",
-    sha256: "37e91c38681e4fd32b1b8d84a01b30354dd1b736c3284fec404ba98627f656e4",
-    sizeBytes: 51_968_178,
+    sha256: "66b99f94b6606b7a47d12d23ddea9c2cabf88fafd43940c36e53f334e2f2cd11",
+    sizeBytes: 53_552_505,
     downloadUrl:
-      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.3.0/PeterBlueBella-Linux.tar.gz",
+      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.4.0/PeterBlueBella-Linux.tar.gz",
     tierNote: "Chapter 1 Standalone · DRM-Free",
   },
   {
     slug: "checksums",
     title: "Release SHA-256 Verification Manifest",
     filename: "SHA256SUMS.txt",
-    sha256: "5b089e9c6193cf2c33c06882995572865b69722e43098dfbadb13ca8f09acc48".replace(
-      "5b089e9c6193cf2c33c06882995572865b69722e43098dfbadb13ca8f09acc48",
-      "5b089e8192424f1eee825c39fc286f7d5604e9caaed8b7999c638b3cb8c7cf3e"
-    ),
+    sha256: "af34d1bfbb794b088a0d7c551cbb1db544d8bae2b714f5173eaf5d33f757880f",
     sizeBytes: 583,
     downloadUrl:
-      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.3.0/SHA256SUMS.txt",
+      "https://github.com/8b-is/peter-blue-and-bella-releases/releases/download/v0.4.0/SHA256SUMS.txt",
     tierNote: "Verify bundle integrity locally",
   },
 ];

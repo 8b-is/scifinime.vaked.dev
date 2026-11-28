@@ -6,7 +6,7 @@ export const onRequestGet: PagesFunction<PagesEnv> = async (context) => {
     {
       status: "ok",
       service: "scifinime-vaked-dev",
-      game_version: env.GAME_VERSION || "0.3.0",
+      game_version: env.GAME_VERSION || "0.4.0",
       stripe_configured: Boolean(
         env.STRIPE_SECRET_KEY?.trim() && env.STRIPE_PRICE_BASE?.trim()
       ),
